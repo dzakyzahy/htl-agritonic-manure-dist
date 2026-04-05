@@ -1,0 +1,92 @@
+﻿Γû▓ Next.js 16.2.2 (Turbopack)
+
+  Creating an optimized production build ...
+Γ£ô Compiled successfully in 24.5s
+  Running TypeScript ...
+node.exe : Failed to type 
+check.
+At line:1 char:1
++ & "C:\Program 
+Files\nodejs/node.exe" 
+"C:\Program 
+Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo        
+      : NotSpecified: (F  
+  ailed to type check.:   
+ String) [], RemoteExc    
+eption
+    + FullyQualifiedError 
+   Id : NativeCommandErr  
+  or
+ 
+
+./src/app/distribution/pag
+e.tsx:121:46
+Type error: Type '(v: 
+number, name: string) => 
+string' is not assignable 
+to type 
+'Formatter<ValueType, 
+NameType> & ((value: 
+ValueType, name: 
+NameType, item: 
+TooltipPayloadEntry, 
+index: number, payload: 
+TooltipPayload) => 
+ReactNode | [...])'.
+  Type '(v: number, name: 
+string) => string' is not 
+assignable to type 
+'Formatter<ValueType, 
+NameType>'.
+    Types of parameters 
+'v' and 'value' are 
+incompatible.
+      Type 'ValueType | 
+undefined' is not 
+assignable to type 
+'number'.
+        Type 'undefined' 
+is not assignable to type 
+'number'.
+
+  [90m119 |[0m ...      
+                          
+  <[33mXAxis[0m 
+dataKey=[32m"name"[0m 
+angle={-[35m45[0m} 
+textAnchor=[32m"end"[0m 
+t...
+  [90m120 |[0m ...      
+                          
+  <[33mYAxis[0m />
+[31m[1m>[0m [90m121 
+|[0m ...                 
+                 
+<[33mTooltip[0m 
+formatter={(v: number, 
+name: string) => nam...
+  [90m    |[0m          
+                          
+           [31m[1m^[0m
+  [90m122 |[0m ...      
+                          
+      
+labelFormatter={(label: 
+string) => {
+  [90m123 |[0m ...      
+                          
+          [36mconst[0m 
+found = chartData.find(d 
+=> d.name ===...
+  [90m124 |[0m ...      
+                          
+          [36mreturn[0m 
+found ? found.fullName : 
+label;
+Next.js build worker 
+exited with code: 1 and 
+signal: null
